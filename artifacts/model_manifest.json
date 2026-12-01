@@ -10,7 +10,7 @@
     "rain_anomaly",
     "temp_anomaly"
   ],
-  "fit_seconds": 0.395,
+  "fit_seconds": 0.371,
   "metrics": {
     "time_holdout": {
       "cutoff_date": "2026-10-08",
@@ -27,13 +27,13 @@
   },
   "model_file": "artifacts/drought_xgb.json",
   "model_sha256": "96e5feba076f0c5d7901b589451e284733339a850aabcf93f140981d22d646e5",
-  "model_version": "2026-11-29T22:56:32+00:00-7bae0a5765b5",
+  "model_version": "2026-12-01T07:23:30+00:00-7bae0a5765b5",
   "n_dates": 331,
   "n_locations": 109,
   "n_train_rows": 36079,
   "num_boost_round": 300,
   "schema_version": 1,
-  "trained_at": "2026-11-29T22:56:32+00:00",
+  "trained_at": "2026-12-01T07:23:30+00:00",
   "training_params": {
     "eta": 0.05,
     "max_depth": 6,
@@ -42,6 +42,6 @@
     "seed": 42,
     "tree_method": "hist"
   },
-  "training_seconds": 0.912,
+  "training_seconds": 0.886,
   "xgboost_version": "3.2.0"
 }
