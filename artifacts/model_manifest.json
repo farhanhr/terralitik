@@ -1,8 +1,8 @@
 {
   "dataset": {
-    "max_date": "2026-12-15",
+    "max_date": "2026-12-17",
     "path": "data/processed/drought_risk.csv",
-    "sha256": "5f197a100d6847b736ae0ac4ffa24f0205125da818db14467c7088458165069a"
+    "sha256": "e98b2baf18908968918fe455e6fcf541a17b9fd41deb0c89b3b82550fedca8ef"
   },
   "features": [
     "precipitation",
@@ -10,30 +10,30 @@
     "rain_anomaly",
     "temp_anomaly"
   ],
-  "fit_seconds": 0.39,
+  "fit_seconds": 0.476,
   "metrics": {
     "time_holdout": {
-      "cutoff_date": "2026-10-10",
-      "mae": 0.014851,
+      "cutoff_date": "2026-10-12",
+      "mae": 0.01469,
       "n_rows": 7303,
-      "r2": 0.992848,
-      "rmse": 0.019357
+      "r2": 0.993079,
+      "rmse": 0.019181
     },
     "train": {
-      "mae": 0.016298,
-      "r2": 0.990997,
-      "rmse": 0.021681
+      "mae": 0.016309,
+      "r2": 0.990969,
+      "rmse": 0.021746
     }
   },
   "model_file": "artifacts/drought_xgb.json",
-  "model_sha256": "0b2217c5e19bc1a8e5ef0f9378c32d3d527eb90f4cd43af004de0e2b4926cc14",
-  "model_version": "2026-12-02T14:12:44+00:00-5f197a100d68",
-  "n_dates": 333,
+  "model_sha256": "4126ba99ee89a7b61d3c935decc868edb02b035e24f0bf36bebed63969fb3494",
+  "model_version": "2026-12-03T18:31:57+00:00-e98b2baf1890",
+  "n_dates": 335,
   "n_locations": 109,
-  "n_train_rows": 36297,
+  "n_train_rows": 36515,
   "num_boost_round": 300,
   "schema_version": 1,
-  "trained_at": "2026-12-02T14:12:44+00:00",
+  "trained_at": "2026-12-03T18:31:57+00:00",
   "training_params": {
     "eta": 0.05,
     "max_depth": 6,
@@ -42,6 +42,6 @@
     "seed": 42,
     "tree_method": "hist"
   },
-  "training_seconds": 0.908,
+  "training_seconds": 1.179,
   "xgboost_version": "3.2.0"
 }
